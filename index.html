@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rapido</title>
+     
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand logo" href="#">
+            <img src="/assets/NewLogo.svg" alt="Bootstrap" width="100" height="100">
+        </a>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Safety</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Careers</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Blog</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Press</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact Us</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Button -->
+        <a href="#" class="btn download-btn">Download App</a>
+
+    </div>
+</nav>
+
+
+<section class="container py-5">
+
+    <div class="row align-items-center">
+
+        <!-- Left Side -->
+        <div class="col-lg-6">
+
+            <h1 class="display-3 fw-bold">
+                India's #1 <br>
+                Ride-hailing App
+            </h1>
+
+            <p class="lead mb-4">
+                Quick, Affordable rides at your doorstep
+            </p>
+
+            <!-- Pickup -->
+            <div class="input-group input-group-lg mb-3">
+                <span class="input-group-text">
+                    <i class="bi bi-geo-alt-fill"></i>
+                </span>
+                <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter Pickup Location">
+            </div>
+
+            <!-- Drop -->
+            <div class="input-group input-group-lg mb-4">
+                <span class="input-group-text">
+                    <i class="bi bi-record-circle-fill"></i>
+                </span>
+                <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter Drop Location">
+            </div>
+
+            <button class="btn btn-warning btn-lg w-100 fw-bold">
+                Book Ride
+            </button>
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="col-lg-6 text-center mt-5 mt-lg-0">
+
+            <img
+                src="./assets/banner_image_new.png"
+                class="img-fluid"
+                alt="Ride">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="container -5">
+
+    <h1 class="fw-bold mb-2.5">Our Services</h1>
+    <div class="bg-warning " style="width:160px; height:4px;"></div>
+
+    <div class="row g-4">
+
+        <!-- Bike Taxi -->
+        <div class="col-md-4">
+            <div class="card border-0 bg-light rounded-4 p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="fw-bold">Bike-Taxi</h3>
+                        <p class="text-muted mb-0">Beat traffic, ride quicker</p>
+                    </div>
+                    <img src="./assets/serviceimage.svg" class="img-fluid" style="width:150px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Auto -->
+        <div class="col-md-4">
+            <div class="card border-0 bg-light rounded-4 p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="fw-bold">Auto</h3>
+                        <p class="text-muted mb-0">Everyday autos, made easy</p>
+                    </div>
+                    <img src="./assets/auto_service.png" class="img-fluid" style="width:150px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Cab -->
+        <div class="col-md-4">
+            <div class="card border-0 bg-light rounded-4 p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="fw-bold">Cab</h3>
+                        <p class="text-muted mb-0">Comfort for every journey</p>
+                    </div>
+                    <img src="./assets/cab_service.png" class="img-fluid" style="width:150px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Parcel -->
+        <div class="col-md-4">
+            <div class="card border-0 bg-light rounded-4 p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="fw-bold">Parcel</h3>
+                        <p class="text-muted mb-0">Quick, secure deliveries</p>
+                    </div>
+                    <img src="./assets/parcel_service.png" class="img-fluid" style="width:150px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Travel & Stay -->
+        <div class="col-md-4">
+            <div class="card border-0 bg-light rounded-4 p-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h3 class="fw-bold">Travel & Stay</h3>
+                        <p class="text-muted mb-0">One app, entire journey</p>
+                    </div>
+                    <img src="./assets/travel_service.png" class="img-fluid" style="width:150px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Metro Ticket -->
+        <div class="col-md-4">
+            <div class="card border-0 bg-light rounded-4 p-3">
+                <div class="d-flex justify-content-between align-items-center boder">
+                    <div>
+                        <h3 class="fw-bold">Metro Ticket</h3>
+                        <p class="text-muted mb-0">Rides to and from the metro</p>
+                    </div>
+                    <img src="./assets/metro_service.png" class="img-fluid" style="width:150px;">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="container -5">
+    <h1 class="fw-bold mb-2.5">Our Services</h1>
+    <div class="bg-warning " style="width:160px; height:4px;"></div>
+    
+<div class="d-flex justify-content-center gap-5 pt-5">
+    <div class="card" style="width: 18rem;">
+  <img src="./assets/image.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h2>Quick Pickup</h2>
+    <p class="card-text">Pickups within minutes that help you save time on every ride. A Rapido is always nearby when you need to get moving.</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./assets/bestfare_offer.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h2>Best Fares</h2>
+    <p class="card-text">Affordable prices designed for everyday rides. Travel more, spend less without compromising on comfort.</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./assets/nevertofar_offer.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h2>Never Too Far</h2>
+    <p class="card-text">Present across 400+ cities and counting. Wherever you go, find a Rapido ride close by.</p>
+  </div>
+</div>
+</div>
+</div>
+
+
+<section class="py-5" style="background:#0D4A8C;">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Left Image -->
+            <div class="col-lg-6 text-center mb-4 mb-lg-0">
+
+                <img src="./assets/showcase_image.png"
+                     class="img-fluid rounded-4"
+                     alt="Earn With Rapido">
+
+            </div>
+
+            <!-- Right Content -->
+            <div class="col-lg-6 text-white">
+
+                <h1 class="display-4 fw-bold">
+                    Earn with Rapido
+                </h1>
+
+                <div class="bg-warning mb-4" style="width:170px;height:5px;"></div>
+
+                <p class="fs-2">
+                    Become a Rapido Captain. Ride when you want,
+                    work how you want, and earn on your own terms.
+                </p>
+
+                <button class="btn btn-warning btn-lg rounded-pill px-5 py-3 fw-bold">
+                    Start Earning →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1 class="display-3 fw-bold mb-1">Download Now</h1>
+        <div class="bg-warning mx-auto" style="width:160px; height:5px;"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+        <!-- User App -->
+        <div class="col-lg-5 col-md-6">
+
+            <div class="card shadow border-0 rounded-4">
+                <div class="card-body d-flex align-items-center p-4">
+
+                    <img src="./assets/NewLogo.svg"
+                         class="img-fluid me-4"
+                         style="width:180px;">
+
+                    <div>
+                        <h2 class="mb-0">Bike-Taxi,</h2>
+                        <h2>Auto & Cabs</h2>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Captain App -->
+        <div class="col-lg-5 col-md-6">
+
+            <div class="card shadow border-0 rounded-4">
+                <div class="card-body d-flex align-items-center p-4">
+
+                    <img src="./assets/NewLogo.svg"
+                         class="img-fluid me-4"
+                          width="180" height="180">
+
+                    <div>
+                        <h2 class="mb-0">Drive &</h2>
+                        <h2>Earn</h2>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="bg-black text-white pt-5 pb-3">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Customer App -->
+            <div class="col-lg-2 col-md-6 mb-4">
+
+                <h5 class="fw-bold mb-4">Customer app</h5>
+
+                <img src="./assets/play_store.svg"
+                     class="img-fluid mb-3"
+                     style="width:180px;">
+
+                <img src="./assets/play_store.svg"
+                     class="img-fluid"
+                     style="width:180px;">
+
+            </div>
+
+            <!-- Captain App -->
+            <div class="col-lg-2 col-md-6 mb-4">
+
+                <h5 class="fw-bold mb-4">Captain app</h5>
+
+                <img src="./assets/app_store.svg"
+                     class="img-fluid"
+                     style="width:180px;">
+
+            </div>
+
+            <!-- Links -->
+            <div class="col-lg-2 col-md-6 mb-4">
+
+                <ul class="list-unstyled">
+
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Home</a></li>
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Careers</a></li>
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Safety</a></li>
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Press</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Terms -->
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <ul class="list-unstyled">
+
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Customer Terms - Bike Taxi</a></li>
+
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Customer Terms - Cabs and Auto</a></li>
+
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Corporate Affairs</a></li>
+
+                    <li class="mb-3"><a href="#" class="text-white text-decoration-none">Captain Terms - Bike Taxi</a></li>
+
+                    <li><a href="#" class="text-white text-decoration-none">Captain Terms - Cabs and Auto</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Social -->
+            <div class="col-lg-2 col-md-6">
+
+                <h4 class="fw-bold mb-4">Follow Us</h4>
+
+                <div class="d-flex gap-4 fs-2">
+
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-twitter"></i>
+                    <i class="bi bi-linkedin"></i>
+                    <i class="bi bi-instagram"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <p class="text-center text-secondary mb-0">
+            © 2026 Roppen Transportation. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
